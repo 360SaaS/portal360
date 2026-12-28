@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portal360": {
+      "type": "http",
+      "url": "https://mcp.portal360.ai/mcp"
+    }
+  }
+}

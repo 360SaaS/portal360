@@ -1,0 +1,10 @@
+Task Title,Description,Status,Priority,Due Date,Assigned To (email),Estimated Hours,Client / Entity Name,Tags
+"Enter the client, the period and the GST method",Use the same dates for every report.,TODO,MEDIUM,,,,,"GST, Set up"
+"Run the GST report, the profit and loss and the balance sheet","All on the same basis, cash or accruals, as the BAS.",TODO,MEDIUM,,,,,"GST, Set up"
+Enter total sales from the ledger and add the GST,Compare with G1 if it is reported GST-inclusive.,TODO,MEDIUM,,,,,"GST, Reconcile the period"
+Compare GST on sales with 1A,Then test it: taxable sales including GST divided by 11.,TODO,MEDIUM,,,,,"GST, Reconcile the period"
+Compare GST on purchases with 1B,Look first at manual journals and overridden GST amounts.,TODO,MEDIUM,,,,,"GST, Reconcile the period"
+Enter the opening GST balance,It should be the amount from the last BAS if that is not paid yet.,TODO,MEDIUM,,,,,"GST, Reconcile the balance"
+Add GST for the period and take off ATO payments or refunds,The result should be the closing GST balance.,TODO,MEDIUM,,,,,"GST, Reconcile the balance"
+Explain any difference,"Common causes: changes to a lodged period, a payment coded to the wrong account, or a cash and accruals mix-up.",TODO,MEDIUM,,,,,"GST, Reconcile the balance"
+Save the reconciliation with the BAS working papers,With the name of the person who prepared it and who reviewed it.,TODO,MEDIUM,,,,,"GST, Reconcile the balance"

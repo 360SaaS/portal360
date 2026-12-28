@@ -1,0 +1,17 @@
+{
+  "name": "portal360",
+  "version": "1.0.0",
+  "description": "Work with your accounting practice's clients, tasks, leads, email and calendar in Portal 360, with your own permissions and a preview before every change.",
+  "author": {
+    "name": "360 SaaS Pty Ltd",
+    "url": "https://portal360.ai"
+  },
+  "homepage": "https://portal360.ai/connect-ai-assistant",
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "practice-management"
+  ],
+  "license": "CC-BY-4.0",
+  "privacyPolicyUrl": "https://portal360.ai/trust-centre/privacy-policy"
+}
